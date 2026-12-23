@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SkillConnect by McOwino | Global Freelance Marketplace</title>
+  <meta name="description" content="SkillConnect by McOwino connects clients with skilled freelancers worldwide. Publish projects, compare proposals, collaborate and get work done.">
+  <meta name="keywords" content="freelance marketplace, hire freelancers, find freelance work, global talent, projects, SkillConnect, McOwino">
+  <meta name="author" content="McOwino">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://22skillconnect.vercel.app/">
+  <meta name="theme-color" content="#101d32">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SkillConnect by McOwino">
+  <meta property="og:url" content="https://22skillconnect.vercel.app/">
+  <meta property="og:title" content="SkillConnect by McOwino | Global Freelance Marketplace">
+  <meta property="og:description" content="A global freelance marketplace connecting clients with independent professionals.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="SkillConnect by McOwino">
+  <meta name="twitter:description" content="Find talent, discover projects and collaborate globally.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">S</span><span>SkillConnect<small>BY McOWINO</small></span></a>
+  <nav><a href="#projects">Explore projects</a><a href="#talent">Find talent</a><a href="#how">How it works</a></nav>
+  <div class="top-actions"><button class="btn btn-quiet" id="loginBtn">Sign in</button><button class="btn btn-primary" id="registerBtn">Join SkillConnect</button><button class="menu-btn" id="menuBtn">☰</button></div>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy"><span class="eyebrow">THE GLOBAL FREELANCE MARKETPLACE</span>
+    <h1>Great work starts<br>with <em>great people.</em></h1>
+    <p>Discover exceptional talent, find meaningful projects and turn your skills into opportunities — wherever you are.</p>
+    <div class="hero-actions"><button class="btn btn-primary btn-lg" id="hireBtn">Find a freelancer <span>↗</span></button><button class="btn btn-outline btn-lg" id="workBtn">Find work</button></div>
+    <div class="trust-line"><span>●</span> Built for clients and independent professionals worldwide</div>
+  </div>
+  <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-card card-main"><div class="card-top"><span class="avatar a1">JD</span><span><b>Jordan Davis</b><small>Product Designer</small></span><span class="online"></span></div><div class="skill-pills"><i>UI/UX</i><i>Figma</i><i>Branding</i></div><div class="card-bottom"><span>Top rated talent</span><b>★ 4.9</b></div></div><div class="floating-stat"><b>2,400+</b><small>Projects delivered</small></div><div class="floating-check">✓</div></div>
+</section>
+<section class="search-wrap"><div class="search-box"><span>⌕</span><input id="searchInput" placeholder="What service or skill are you looking for?"><select id="categoryFilter"><option value="">All categories</option><option>Development & IT</option><option>Design & Creative</option><option>Writing & Translation</option><option>Digital Marketing</option><option>Video & Animation</option><option>Business Services</option></select><button class="btn btn-primary" id="searchBtn">Search</button></div></section>
+<section class="section" id="projects"><div class="section-head"><div><span class="eyebrow">OPPORTUNITIES</span><h2>Explore latest projects</h2><p>Find projects that match your expertise.</p></div><button class="btn btn-outline" id="postProjectBtn">＋ Post a project</button></div><div id="projectGrid" class="project-grid"><div class="empty-state">Loading projects…</div></div></section>
+<section class="section talent-section" id="talent"><div class="section-head"><div><span class="eyebrow">WORLD-CLASS EXPERTISE</span><h2>Work with exceptional talent</h2><p>Build your team with professionals who care about the details.</p></div></div><div class="talent-grid"><article class="talent-card"><div class="talent-icon">✦</div><h3>Design & Creative</h3><p>Brand identity, graphics, UI/UX and illustrations.</p></article><article class="talent-card"><div class="talent-icon">⌘</div><h3>Development & IT</h3><p>Websites, apps, APIs and technical solutions.</p></article><article class="talent-card"><div class="talent-icon">Aa</div><h3>Writing & Translation</h3><p>Content, copywriting, editing and localization.</p></article><article class="talent-card"><div class="talent-icon">↗</div><h3>Marketing</h3><p>SEO, campaigns, analytics and social growth.</p></article></div></section>
+<section class="how-section" id="how"><div class="section"><span class="eyebrow">SIMPLE BY DESIGN</span><h2>From idea to done, in three steps.</h2><div class="steps"><div><b>01</b><h3>Discover or publish</h3><p>Find the right project or describe the work you need done.</p></div><div><b>02</b><h3>Connect and agree</h3><p>Review proposals, choose a professional and agree on scope.</p></div><div><b>03</b><h3>Deliver with confidence</h3><p>Track progress, review the delivery and complete the project.</p></div></div></div></section>
+<section class="cta"><div><span class="eyebrow">YOUR NEXT OPPORTUNITY AWAITS</span><h2>Make your next move count.</h2><p>Join a marketplace built to help good work happen.</p></div><button class="btn btn-light btn-lg" id="ctaJoin">Get started ↗</button></section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">S</span><span>SkillConnect<small>BY McOWINO</small></span></a><span>© <span id="year"></span> SkillConnect by McOwino. All rights reserved.</span><span>Built for opportunity.</span></footer>
+<div class="modal-backdrop" id="modalBackdrop"><div class="modal"><button class="modal-close" id="modalClose">×</button><div id="modalContent"></div></div></div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>
